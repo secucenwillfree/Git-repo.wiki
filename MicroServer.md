@@ -12,6 +12,14 @@ _### Spring boot 2.7.8_
 _### myBatis 2.3.0_
 _### springdoc-openapi-ui 1.7.0_
 
+- 개발툴(IDE - Integrated Development Environment) : STS
+- Springboot 2.7.8 / temurin 17 [( 다운로드 :: temurin adoptium )](https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11)
+- myBatis 2.3.0
+- springdoc-openapi-ui 1.7.0
+- Thymeleaf
+- Postman API 실행도구
+- Swagger 문서화도구
+
 Restful API 예시
 Thymeleaf 예시 (부트스트랩) - 웹과 독립형 환경 모두를 위한 최신 서버측 Java 템플릿 엔진
 
