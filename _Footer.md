@@ -9,8 +9,8 @@
 * springdoc-openapi-ui 1.7.0 
 * Thymeleaf
 
-Postman API 실행도구 
-Swagger 문서화도구 
+* Postman API 실행도구 
+* Swagger 문서화도구 
 
 Restful API 예시 
 Thymeleaf 예시 (부트스트랩) - 웹과 독립형 환경 모두를 위한 최신 서버측 Java 템플릿 엔진 https://spring.io/tools
